@@ -1,0 +1,7 @@
+{
+    "voice_enabled": true,
+    "microphone": "Default",
+    "startup_enabled": true,
+    "volume": 92,
+    "theme": "Dark"
+}

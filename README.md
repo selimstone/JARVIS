@@ -1,92 +1,83 @@
-# J.A.R.V.I.S. — Personal AI Desktop Assistant
+# J.A.R.V.I.S — Personal AI Desktop Assistant
 
-**JARVIS**, Python ile geliştirilmiş, sesli komutları anlayabilen ve bilgisayar üzerinde çeşitli işlemleri gerçekleştirebilen kişisel masaüstü asistanıdır.
+**JARVIS**, Windows bilgisayarlar için Python ile geliştirilen kişisel yapay zekâ ve masaüstü asistanı projesidir.
 
-Modern arayüzü, yapay zekâ entegrasyonu, bilgisayar kontrol yetenekleri ve otomatik güncelleme sistemiyle günlük bilgisayar kullanımını daha kolay ve akıllı hâle getirmeyi amaçlar.
+Modern bir masaüstü arayüzü üzerinden yapay zekâ ile sohbet etmeyi, sesli komutlar kullanmayı ve bilgisayarın çeşitli işlevlerini yönetmeyi amaçlar.
+
+> Project status: Active Development
 
 ## ✨ Özellikler
 
-### 🎙️ Sesli Asistan
-- Sesli komutları algılama.
-- Sesli yanıt verme.
-- Yapay zekâ ile sohbet.
-- Sesli asistanı arayüz üzerinden etkinleştirme.
+- **Yapay Zekâ:** OpenRouter üzerinden yapay zekâ destekli sohbet.
+- **Sesli Asistan:** Sesli komutları algılama ve sesli yanıt verme.
+- **Bilgisayar Kontrolü:** Desteklenen sistem işlemlerini komutlarla gerçekleştirme.
+- **Uygulama Yönetimi:** Desteklenen uygulamaları açma ve kapatma.
+- **Sistem Takibi:** CPU, RAM, disk ve batarya bilgilerini görüntüleme.
+- **Ekran Görüntüsü:** Bilgisayar ekranının görüntüsünü alma.
+- **İnternet ve Wi-Fi:** Ağ bağlantısı bilgilerini kontrol etme.
+- **Otomatik Güncelleme:** Güncelleme altyapısı üzerinden yeni sürümlere geçiş.
+- **Modern Arayüz:** CustomTkinter ile hazırlanmış koyu temalı masaüstü paneli.
 
-### 💻 Bilgisayar Kontrolü
-- Uygulamaları açma ve kapatma.
-- Bilgisayarı kapatma ve yeniden başlatma.
-- Uyku moduna geçirme.
-- Ses seviyesini artırma ve azaltma.
-- Sesi kapatma ve açma.
-- Ekran görüntüsü alma.
+## 🖥️ Kullanılan Teknolojiler
 
-### 📊 Sistem Bilgileri
-- CPU kullanımı.
-- RAM kullanımı.
-- Disk durumu.
-- Pil ve şarj durumu.
-- İnternet ve Wi-Fi durumu.
-- Açık uygulamaları görüntüleme.
-
-### 🤖 Yapay Zekâ
-- AI destekli sohbet sistemi.
-- OpenRouter API entegrasyonu.
-- Doğal dil üzerinden komut işleme.
-
-### 🔄 Otomatik Güncelleme
-- Yeni sürümleri kontrol etme.
-- Güncellemeleri indirme ve yükleme.
-- Uygulamayı yeni sürümle yeniden başlatma.
-
-### 🎨 Modern Arayüz
-- CustomTkinter tabanlı masaüstü arayüzü.
-- Animasyonlu merkezi JARVIS çekirdeği.
-- Sistem durumunu gösteren paneller.
-- Mavi ağırlıklı modern tasarım.
-
-## 🛠️ Kullanılan Teknolojiler
-
-- Python 3
+- Python
 - CustomTkinter
-- Tkinter
-- PyAutoGUI
+- OpenRouter API
 - Vosk
 - SoundDevice
-- pyttsx3
-- OpenRouter API
+- PyAutoGUI
+- Pyttsx3
 - Requests
+- Windows sistem araçları
 
-## 🚀 Kurulum
+## 📋 Gereksinimler
 
-Projeyi bilgisayarınıza klonlayın:
+- Windows 10 veya Windows 11
+- Python 3.11 veya uyumlu sürüm
+- İnternet bağlantısı
+- OpenRouter API anahtarı
+- Proje için gerekli Vosk ses modeli
+
+## ⚙️ Kurulum
+
+Projeyi bilgisayarına klonla:
 
 ```bash
-git clone https://github.com/selimstone/JARVIS.git
-```
-
-Proje klasörüne girin:
-
-```bash
+git clone https://github.com/KULLANICI_ADIN/JARVIS.git
 cd JARVIS
 ```
 
-Uygulamayı başlatın:
+Sanal ortam oluştur:
 
 ```bash
-python app.py
+python -m venv venv
 ```
 
-Windows üzerinde EXE oluşturmak için:
+Sanal ortamı etkinleştir:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+Gerekli Python paketlerini kur:
 
 ```bash
-build_jarvis.bat
+pip install -r requirements.txt
 ```
 
-## 🔐 Güvenlik
+Proje kök dizininde `.env` dosyası oluştur ve API anahtarını ekle:
 
-- API anahtarlarınızı herkese açık GitHub deposuna yüklemeyin.
-- `.env` dosyanızı paylaşmayın.
-- Kişisel yapılandırma ve gizli bilgilerinizi koruyun.
+```env
+OPENROUTER_API_KEY=API_ANAHTARIN
+```
+
+Vosk modelini proje içerisindeki `model` klasörüne yerleştir.
+
+Uygulamayı başlat:
+
+```bash
+py app.py
+```
 
 ## 📁 Proje Yapısı
 
@@ -94,19 +85,34 @@ build_jarvis.bat
 JARVIS/
 │
 ├── app.py
+├── updater.py
+├── create_release_zip.py
 ├── build_jarvis.bat
 ├── jarvis.ico
-├── README.md
-├── .gitignore
-└── .env.example
+├── requirements.txt
+├── .env
+├── model/
+│
+└── README.md
 ```
 
-## 🎯 Projenin Amacı
+## 🔐 Güvenlik
 
-JARVIS'in amacı, bilgisayarı yalnızca komutlarla değil, doğal konuşma ve yapay zekâ desteğiyle yönetilebilen kişisel bir asistana dönüştürmektir.
+- API anahtarlarını herkese açık depolarda paylaşma.
+- `.env` dosyasını GitHub'a yükleme.
+- Kişisel erişim bilgilerini ve gizli yapılandırmaları paylaşma.
+- `.gitignore` dosyasında gizli dosyaların hariç tutulduğundan emin ol.
 
-**JARVIS — Your Personal AI Assistant.**
+## 🚀 Geliştirme
+
+JARVIS sürekli geliştirilen bir kişisel asistan projesidir. Yeni özellikler, performans iyileştirmeleri ve hata düzeltmeleri geliştirme sürecinde eklenmektedir.
+
+## 👨‍💻 Geliştirici
+
+**JARVIS Desktop — Personal AI Assistant**
+
+Python ile geliştirilen bağımsız bir masaüstü asistanı projesi.
 
 ---
 
-Developed by **Selim Aktaş**.
+*J.A.R.V.I.S — Your Personal AI Assistant.*

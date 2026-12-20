@@ -1,0 +1,57 @@
+{
+    "chats": [
+        {
+            "id": "a7ca3da6-a54e-4f47-8638-bdbfe17abfe3",
+            "title": "Yeni Sohbet",
+            "created_at": "20.12.2026 14:18",
+            "messages": [
+                {
+                    "role": "assistant",
+                    "message": "Merhaba. Ben JARVIS. Kontrol merkezine hoş geldin. Benimle yazılı olarak konuşabilir veya sesli asistanı başlatabilirsin. Sesli kullanım için SELAM demen yeterli.",
+                    "timestamp": "14:18"
+                },
+                {
+                    "role": "assistant",
+                    "message": "Merhaba. Ben JARVIS. Kontrol merkezine hoş geldin. Benimle yazılı olarak konuşabilir veya sesli asistanı başlatabilirsin. Sesli kullanım için SELAM demen yeterli.",
+                    "timestamp": "14:19"
+                },
+                {
+                    "role": "assistant",
+                    "message": "Merhaba. Ben JARVIS. Kontrol merkezine hoş geldin. Benimle yazılı olarak konuşabilir veya sesli asistanı başlatabilirsin. Sesli kullanım için SELAM demen yeterli.",
+                    "timestamp": "14:27"
+                },
+                {
+                    "role": "assistant",
+                    "message": "Merhaba. Ben JARVIS. Kontrol merkezine hoş geldin. Benimle yazılı olarak konuşabilir veya sesli asistanı başlatabilirsin. Sesli kullanım için SELAM demen yeterli.",
+                    "timestamp": "14:29"
+                },
+                {
+                    "role": "assistant",
+                    "message": "Merhaba. Ben JARVIS. Kontrol merkezine hoş geldin. Benimle yazılı olarak konuşabilir veya sesli asistanı başlatabilirsin. Sesli kullanım için SELAM demen yeterli.",
+                    "timestamp": "14:31"
+                },
+                {
+                    "role": "assistant",
+                    "message": "Merhaba. Ben JARVIS. Kontrol merkezine hoş geldin. Benimle yazılı olarak konuşabilir veya sesli asistanı başlatabilirsin. Sesli kullanım için SELAM demen yeterli.",
+                    "timestamp": "14:32"
+                },
+                {
+                    "role": "assistant",
+                    "message": "Merhaba. Ben JARVIS. Kontrol merkezine hoş geldin. Benimle yazılı olarak konuşabilir veya sesli asistanı başlatabilirsin. Sesli kullanım için SELAM demen yeterli.",
+                    "timestamp": "14:32"
+                },
+                {
+                    "role": "assistant",
+                    "message": "Merhaba. Ben JARVIS. Kontrol merkezine hoş geldin. Benimle yazılı olarak konuşabilir veya sesli asistanı başlatabilirsin. Sesli kullanım için SELAM demen yeterli.",
+                    "timestamp": "14:33"
+                },
+                {
+                    "role": "assistant",
+                    "message": "Merhaba. Ben JARVIS. Kontrol merkezine hoş geldin. Benimle yazılı olarak konuşabilir veya sesli asistanı başlatabilirsin. Sesli kullanım için SELAM demen yeterli.",
+                    "timestamp": "14:33"
+                }
+            ]
+        }
+    ],
+    "current_chat_id": "a7ca3da6-a54e-4f47-8638-bdbfe17abfe3"
+}
