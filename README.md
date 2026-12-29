@@ -116,3 +116,9 @@ Python ile geliştirilen bağımsız bir masaüstü asistanı projesi.
 ---
 
 *J.A.R.V.I.S — Your Personal AI Assistant.*
+
+---
+
+## Support
+
+If you find this project useful, consider [supporting my open-source work on GitHub Sponsors](https://github.com/sponsors/selimstone). Your support helps me maintain existing projects, fix bugs, and develop new tools. 💙
